@@ -1,0 +1,72 @@
+{
+    "selected_model": "XGBoost",
+    "validation_f1": {
+        "Random Forest": 0.9970678155616892,
+        "XGBoost": 0.9972744808627947
+    },
+    "test_results": {
+        "Random Forest": {
+            "Accuracy": 0.9989553580873797,
+            "Precision": 0.995983119724914,
+            "Recall": 0.997839056701273,
+            "F1 Score": 0.9969102244193959,
+            "False Positive Rate": 0.0008177967854540363,
+            "TP": 63723,
+            "TN": 314002,
+            "FP": 257,
+            "FN": 138,
+            "Confusion Matrix": [
+                [
+                    314002,
+                    257
+                ],
+                [
+                    138,
+                    63723
+                ]
+            ]
+        },
+        "XGBoost": {
+            "Accuracy": 0.9991589971437639,
+            "Precision": 0.9953538408768456,
+            "Recall": 0.9996868198117788,
+            "F1 Score": 0.997515625,
+            "False Positive Rate": 0.0009482624204875597,
+            "TP": 63841,
+            "TN": 313961,
+            "FP": 298,
+            "FN": 20,
+            "Confusion Matrix": [
+                [
+                    313961,
+                    298
+                ],
+                [
+                    20,
+                    63841
+                ]
+            ]
+        },
+        "Selected Model": {
+            "Accuracy": 0.9991589971437639,
+            "Precision": 0.9953538408768456,
+            "Recall": 0.9996868198117788,
+            "F1 Score": 0.997515625,
+            "False Positive Rate": 0.0009482624204875597,
+            "TP": 63841,
+            "TN": 313961,
+            "FP": 298,
+            "FN": 20,
+            "Confusion Matrix": [
+                [
+                    313961,
+                    298
+                ],
+                [
+                    20,
+                    63841
+                ]
+            ]
+        }
+    }
+}
